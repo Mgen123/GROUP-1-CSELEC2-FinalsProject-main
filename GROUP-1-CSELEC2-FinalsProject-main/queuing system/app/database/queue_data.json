@@ -1,0 +1,9 @@
+{
+  "next_ticket": 9,
+  "waiting": [],
+  "current": null,
+  "served_total": 8,
+  "daily_limit": null,
+  "current_daily_count": 8,
+  "last_reset_date": "2026-05-23"
+}
